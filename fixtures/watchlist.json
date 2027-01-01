@@ -1,0 +1,5 @@
+{"events": [
+  {"name": "Snowglobe Jam", "urls": ["fixture:snowglobe.html", "fixture:snowglobe-form.html"]},
+  {"name": "Tinsel Bounty", "urls": ["fixture:tinsel.html"]},
+  {"name": "Mystery Mitten Prize", "urls": ["fixture:mitten.html"]}
+]}
