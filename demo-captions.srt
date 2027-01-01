@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:02,585
+This is the Deadline Goblin.
+
+2
+00:00:02,635 --> 00:00:07,950
+It lives on a Fly Sprite, and yes, it
+chose that sweater.
+
+3
+00:00:08,000 --> 00:00:12,319
+Hack-mas closes at midnight on January
+first.
+
+4
+00:00:12,369 --> 00:00:14,164
+But which midnight?
+
+5
+00:00:14,214 --> 00:00:17,950
+The two readings are a whole day apart.
+
+6
+00:00:18,000 --> 00:00:22,208
+The goblin reads the website and the entry
+form.
+
+7
+00:00:22,258 --> 00:00:28,950
+The form gives an exact minute, so now I
+have one deadline, not two.
+
+8
+00:00:29,000 --> 00:00:30,250
+Then it acts.
+
+9
+00:00:30,300 --> 00:00:35,550
+It opens a GitHub ticket through a Sprites
+connector,
+
+10
+00:00:35,600 --> 00:00:39,950
+so there is no GitHub token on this
+machine.
+
+11
+00:00:40,000 --> 00:00:43,415
+The fine print becomes a checklist.
+
+12
+00:00:43,465 --> 00:00:49,950
+If the date moves, or time gets short, it
+comes back and comments.
+
+13
+00:00:50,000 --> 00:00:54,369
+And in the last six hours, it screams.
+
+14
+00:00:54,419 --> 00:00:59,950
+Close the ticket, and it finally lets you
+sleep.
